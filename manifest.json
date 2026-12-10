@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "audience": "all",
+  "image": "https://raw.githubusercontent.com/inquangcao3a-art/3A_Smart_Tools_Banner/main/banner-0972ae8a035448297a1ba606ecd851b82ac9384958c17f04ed235252a8127c8b.gif",
+  "sha256": "0972ae8a035448297a1ba606ecd851b82ac9384958c17f04ed235252a8127c8b",
+  "effect": "none",
+  "speed": 1,
+  "loop": true
+}
