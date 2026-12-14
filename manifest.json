@@ -1,8 +1,8 @@
 {
   "enabled": true,
   "audience": "all",
-  "image": "https://raw.githubusercontent.com/inquangcao3a-art/3A_Smart_Tools_Banner/main/banner-6a5a446177930b0a87851011adc5aef7bf18421b97ef10106b35fb9096e31458.gif",
-  "sha256": "6a5a446177930b0a87851011adc5aef7bf18421b97ef10106b35fb9096e31458",
+  "image": "https://raw.githubusercontent.com/inquangcao3a-art/3A_Smart_Tools_Banner/A59/banner-cd6df4bb9f529d0d0d86e553b75693d84de0480f63bd7eba644ccebf2752300a.gif",
+  "sha256": "cd6df4bb9f529d0d0d86e553b75693d84de0480f63bd7eba644ccebf2752300a",
   "effect": "none",
   "speed": 1,
   "loop": true
